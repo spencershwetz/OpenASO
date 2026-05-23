@@ -1,0 +1,2834 @@
+[
+  {
+    "appStoreID": 6476047950,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::7110.65::us::iphone",
+          "keyword": "7110.65",
+          "lastRefreshAt": "2026-05-21T01:59:06Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "7110.65::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::7110.65::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::air traffic control::us::iphone",
+          "keyword": "air traffic control",
+          "lastRefreshAt": "2026-05-21T01:59:07Z",
+          "latestRank": 21,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic control::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::air traffic control::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::air traffic control toolkit::us::iphone",
+          "keyword": "air traffic control toolkit",
+          "lastRefreshAt": "2026-05-21T01:59:06Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic control toolkit::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::air traffic control toolkit::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::air traffic control training::us::iphone",
+          "keyword": "air traffic control training",
+          "lastRefreshAt": "2026-05-21T01:59:06Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic control training::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::air traffic control training::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::air traffic controller::us::iphone",
+          "keyword": "air traffic controller",
+          "lastRefreshAt": "2026-05-21T01:59:07Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic controller::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::air traffic controller::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::air traffic exam::us::iphone",
+          "keyword": "air traffic exam",
+          "lastRefreshAt": "2026-05-21T01:55:39Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic exam::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::air traffic exam::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::approach control::us::iphone",
+          "keyword": "approach control",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "approach control::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::approach control::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::atc phraseology::us::iphone",
+          "keyword": "atc phraseology",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc phraseology::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::atc phraseology::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::atc reference::us::iphone",
+          "keyword": "atc reference",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc reference::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::atc reference::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::atc study::us::iphone",
+          "keyword": "atc study",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc study::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::atc study::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::atc study guide::us::iphone",
+          "keyword": "atc study guide",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc study guide::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::atc study guide::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::atc toolkit::us::iphone",
+          "keyword": "atc toolkit",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc toolkit::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::atc toolkit::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::aviation reference::us::iphone",
+          "keyword": "aviation reference",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "aviation reference::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::aviation reference::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::aviation study::us::iphone",
+          "keyword": "aviation study",
+          "lastRefreshAt": "2026-05-21T01:55:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "aviation study::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::aviation study::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::aviation tools::us::iphone",
+          "keyword": "aviation tools",
+          "lastRefreshAt": "2026-05-21T01:55:41Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "aviation tools::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::aviation tools::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::control tower::us::iphone",
+          "keyword": "control tower",
+          "lastRefreshAt": "2026-05-21T01:55:41Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "control tower::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::control tower::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::controller training::us::iphone",
+          "keyword": "controller training",
+          "lastRefreshAt": "2026-05-21T01:55:41Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "controller training::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::controller training::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::faa 7110.65::us::iphone",
+          "keyword": "faa 7110.65",
+          "lastRefreshAt": "2026-05-21T01:55:41Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "faa 7110.65::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::faa 7110.65::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::faa academy::us::iphone",
+          "keyword": "faa academy",
+          "lastRefreshAt": "2026-05-21T01:55:42Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "faa academy::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::faa academy::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::faa orders::us::iphone",
+          "keyword": "faa orders",
+          "lastRefreshAt": "2026-05-21T01:55:42Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "faa orders::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::faa orders::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::faa study guide::us::iphone",
+          "keyword": "faa study guide",
+          "lastRefreshAt": "2026-05-21T01:55:42Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "faa study guide::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::faa study guide::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::live atc::us::iphone",
+          "keyword": "live atc",
+          "lastRefreshAt": "2026-05-21T01:55:42Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "live atc::us::iphone",
+          "resultCount": 20,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::live atc::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::pilot radio::us::iphone",
+          "keyword": "pilot radio",
+          "lastRefreshAt": "2026-05-21T01:55:43Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "pilot radio::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::pilot radio::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::pilot tools::us::iphone",
+          "keyword": "pilot tools",
+          "lastRefreshAt": "2026-05-21T01:55:43Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "pilot tools::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::pilot tools::us::iphone"
+        },
+        {
+          "appStoreID": "6476047950",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6476047950::radar controller::us::iphone",
+          "keyword": "radar controller",
+          "lastRefreshAt": "2026-05-21T01:55:43Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "radar controller::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6476047950::radar controller::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "Air Traffic Control Toolkit",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6476047950",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6476047950::7110.65::us::iphone",
+            "keyword": "7110.65",
+            "lastRefreshAt": "2026-05-21T01:59:06Z",
+            "latestRank": 1,
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "7110.65::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6476047950::7110.65::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6476047950",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6476047950::air traffic control toolkit::us::iphone",
+            "keyword": "air traffic control toolkit",
+            "lastRefreshAt": "2026-05-21T01:59:06Z",
+            "latestRank": 1,
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic control toolkit::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6476047950::air traffic control toolkit::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6476047950",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6476047950::air traffic control training::us::iphone",
+            "keyword": "air traffic control training",
+            "lastRefreshAt": "2026-05-21T01:59:06Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic control training::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6476047950::air traffic control training::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6476047950",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6476047950::air traffic control::us::iphone",
+            "keyword": "air traffic control",
+            "lastRefreshAt": "2026-05-21T01:59:07Z",
+            "latestRank": 21,
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic control::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6476047950::air traffic control::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6476047950",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6476047950::air traffic controller::us::iphone",
+            "keyword": "air traffic controller",
+            "lastRefreshAt": "2026-05-21T01:59:07Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic controller::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6476047950::air traffic controller::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  },
+  {
+    "appStoreID": 6759210610,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::air traffic control game::us::iphone",
+          "keyword": "air traffic control game",
+          "lastRefreshAt": "2026-05-21T01:59:08Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic control game::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::air traffic control game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::air traffic control simulator::us::iphone",
+          "keyword": "air traffic control simulator",
+          "lastRefreshAt": "2026-05-21T01:59:08Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic control simulator::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::air traffic control simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::air traffic controller game::us::iphone",
+          "keyword": "air traffic controller game",
+          "lastRefreshAt": "2026-05-21T01:59:08Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic controller game::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::air traffic controller game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::air traffic game::us::iphone",
+          "keyword": "air traffic game",
+          "lastRefreshAt": "2026-05-21T01:59:09Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "air traffic game::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::air traffic game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::aircraft sequencing::us::iphone",
+          "keyword": "aircraft sequencing",
+          "lastRefreshAt": "2026-05-21T01:59:09Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "aircraft sequencing::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::aircraft sequencing::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::airplane traffic::us::iphone",
+          "keyword": "airplane traffic",
+          "lastRefreshAt": "2026-05-21T01:57:09Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "airplane traffic::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::airplane traffic::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::airport management game::us::iphone",
+          "keyword": "airport management game",
+          "lastRefreshAt": "2026-05-21T01:57:10Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "airport management game::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::airport management game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::airport simulator::us::iphone",
+          "keyword": "airport simulator",
+          "lastRefreshAt": "2026-05-21T01:57:12Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "airport simulator::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::airport simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::airport tower::us::iphone",
+          "keyword": "airport tower",
+          "lastRefreshAt": "2026-05-21T01:57:14Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "airport tower::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::airport tower::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::atc simulator::us::iphone",
+          "keyword": "atc simulator",
+          "lastRefreshAt": "2026-05-21T01:57:14Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc simulator::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::atc simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::atc tower trainer::us::iphone",
+          "keyword": "atc tower trainer",
+          "lastRefreshAt": "2026-05-21T01:57:15Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc tower trainer::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::atc tower trainer::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::atc training::us::iphone",
+          "keyword": "atc training",
+          "lastRefreshAt": "2026-05-21T01:57:17Z",
+          "latestRank": 17,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "atc training::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::atc training::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::aviation game::us::iphone",
+          "keyword": "aviation game",
+          "lastRefreshAt": "2026-05-21T01:57:18Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "aviation game::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::aviation game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::aviation simulator::us::iphone",
+          "keyword": "aviation simulator",
+          "lastRefreshAt": "2026-05-21T01:57:19Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "aviation simulator::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::aviation simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::control tower game::us::iphone",
+          "keyword": "control tower game",
+          "lastRefreshAt": "2026-05-21T01:57:22Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "control tower game::us::iphone",
+          "resultCount": 21,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::control tower game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::controller simulator::us::iphone",
+          "keyword": "controller simulator",
+          "lastRefreshAt": "2026-05-21T01:57:27Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "controller simulator::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::controller simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::flight control game::us::iphone",
+          "keyword": "flight control game",
+          "lastRefreshAt": "2026-05-21T01:57:33Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "flight control game::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::flight control game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::flight simulator tower::us::iphone",
+          "keyword": "flight simulator tower",
+          "lastRefreshAt": "2026-05-21T01:57:34Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "flight simulator tower::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::flight simulator tower::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::plane landing game::us::iphone",
+          "keyword": "plane landing game",
+          "lastRefreshAt": "2026-05-21T01:57:36Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "plane landing game::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::plane landing game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::plane simulator::us::iphone",
+          "keyword": "plane simulator",
+          "lastRefreshAt": "2026-05-21T01:57:38Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "plane simulator::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::plane simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::radar game::us::iphone",
+          "keyword": "radar game",
+          "lastRefreshAt": "2026-05-21T01:57:39Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "radar game::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::radar game::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::runway control::us::iphone",
+          "keyword": "runway control",
+          "lastRefreshAt": "2026-05-21T01:57:40Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "runway control::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::runway control::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::tower control::us::iphone",
+          "keyword": "tower control",
+          "lastRefreshAt": "2026-05-21T01:57:41Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "tower control::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::tower control::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::tower simulator::us::iphone",
+          "keyword": "tower simulator",
+          "lastRefreshAt": "2026-05-21T01:57:42Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "tower simulator::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::tower simulator::us::iphone"
+        },
+        {
+          "appStoreID": "6759210610",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6759210610::tower trainer::us::iphone",
+          "keyword": "tower trainer",
+          "lastRefreshAt": "2026-05-21T01:57:44Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "tower trainer::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6759210610::tower trainer::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "ATC Tower Trainer",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6759210610",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6759210610::air traffic control game::us::iphone",
+            "keyword": "air traffic control game",
+            "lastRefreshAt": "2026-05-21T01:59:08Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic control game::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6759210610::air traffic control game::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6759210610",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6759210610::air traffic control simulator::us::iphone",
+            "keyword": "air traffic control simulator",
+            "lastRefreshAt": "2026-05-21T01:59:08Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic control simulator::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6759210610::air traffic control simulator::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6759210610",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6759210610::air traffic controller game::us::iphone",
+            "keyword": "air traffic controller game",
+            "lastRefreshAt": "2026-05-21T01:59:08Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic controller game::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6759210610::air traffic controller game::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6759210610",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6759210610::air traffic game::us::iphone",
+            "keyword": "air traffic game",
+            "lastRefreshAt": "2026-05-21T01:59:09Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "air traffic game::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6759210610::air traffic game::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6759210610",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6759210610::aircraft sequencing::us::iphone",
+            "keyword": "aircraft sequencing",
+            "lastRefreshAt": "2026-05-21T01:59:09Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "aircraft sequencing::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6759210610::aircraft sequencing::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  },
+  {
+    "appStoreID": 6761836595,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::camera assistant::us::iphone",
+          "keyword": "camera assistant",
+          "lastRefreshAt": "2026-05-21T01:59:11Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera assistant::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::camera assistant::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::camera exposure::us::iphone",
+          "keyword": "camera exposure",
+          "lastRefreshAt": "2026-05-21T01:59:11Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera exposure::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::camera exposure::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::camera monitor::us::iphone",
+          "keyword": "camera monitor",
+          "lastRefreshAt": "2026-05-21T01:59:11Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera monitor::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::camera monitor::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::cinema camera::us::iphone",
+          "keyword": "cinema camera",
+          "lastRefreshAt": "2026-05-21T01:59:11Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "cinema camera::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::cinema camera::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::cinematography tools::us::iphone",
+          "keyword": "cinematography tools",
+          "lastRefreshAt": "2026-05-21T01:59:12Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "cinematography tools::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::cinematography tools::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::color chart::us::iphone",
+          "keyword": "color chart",
+          "lastRefreshAt": "2026-05-21T01:58:29Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "color chart::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::color chart::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::color grading::us::iphone",
+          "keyword": "color grading",
+          "lastRefreshAt": "2026-05-21T01:58:30Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "color grading::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::color grading::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::color viewer::us::iphone",
+          "keyword": "color viewer",
+          "lastRefreshAt": "2026-05-21T01:58:30Z",
+          "latestRank": 2,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "color viewer::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::color viewer::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::exposure monitor::us::iphone",
+          "keyword": "exposure monitor",
+          "lastRefreshAt": "2026-05-21T01:58:30Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "exposure monitor::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::exposure monitor::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::exposure tool::us::iphone",
+          "keyword": "exposure tool",
+          "lastRefreshAt": "2026-05-21T01:58:30Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "exposure tool::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::exposure tool::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::false color::us::iphone",
+          "keyword": "false color",
+          "lastRefreshAt": "2026-05-21T01:58:32Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "false color::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::false color::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::false color camera::us::iphone",
+          "keyword": "false color camera",
+          "lastRefreshAt": "2026-05-21T01:58:31Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "false color camera::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::false color camera::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::false color viewer::us::iphone",
+          "keyword": "false color viewer",
+          "lastRefreshAt": "2026-05-21T01:58:31Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "false color viewer::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::false color viewer::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::filmmaker tools::us::iphone",
+          "keyword": "filmmaker tools",
+          "lastRefreshAt": "2026-05-21T01:58:32Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "filmmaker tools::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::filmmaker tools::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::image analysis::us::iphone",
+          "keyword": "image analysis",
+          "lastRefreshAt": "2026-05-21T01:58:33Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "image analysis::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::image analysis::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::ire exposure::us::iphone",
+          "keyword": "ire exposure",
+          "lastRefreshAt": "2026-05-21T01:58:33Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "ire exposure::us::iphone",
+          "resultCount": 1,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::ire exposure::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::lighting meter::us::iphone",
+          "keyword": "lighting meter",
+          "lastRefreshAt": "2026-05-21T01:58:33Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "lighting meter::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::lighting meter::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::lut preview::us::iphone",
+          "keyword": "lut preview",
+          "lastRefreshAt": "2026-05-21T01:58:34Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "lut preview::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::lut preview::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::photo exposure::us::iphone",
+          "keyword": "photo exposure",
+          "lastRefreshAt": "2026-05-21T01:58:35Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo exposure::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::photo exposure::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::pro video tools::us::iphone",
+          "keyword": "pro video tools",
+          "lastRefreshAt": "2026-05-21T01:58:36Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "pro video tools::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::pro video tools::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::set lighting::us::iphone",
+          "keyword": "set lighting",
+          "lastRefreshAt": "2026-05-21T01:58:36Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "set lighting::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::set lighting::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::video color::us::iphone",
+          "keyword": "video color",
+          "lastRefreshAt": "2026-05-21T01:58:37Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video color::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::video color::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::video exposure::us::iphone",
+          "keyword": "video exposure",
+          "lastRefreshAt": "2026-05-21T01:58:38Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video exposure::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::video exposure::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::video production::us::iphone",
+          "keyword": "video production",
+          "lastRefreshAt": "2026-05-21T01:58:38Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video production::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::video production::us::iphone"
+        },
+        {
+          "appStoreID": "6761836595",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6761836595::video scopes::us::iphone",
+          "keyword": "video scopes",
+          "lastRefreshAt": "2026-05-21T01:58:39Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video scopes::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6761836595::video scopes::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "False Color Viewer",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6761836595",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6761836595::camera assistant::us::iphone",
+            "keyword": "camera assistant",
+            "lastRefreshAt": "2026-05-21T01:59:11Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera assistant::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6761836595::camera assistant::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6761836595",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6761836595::camera exposure::us::iphone",
+            "keyword": "camera exposure",
+            "lastRefreshAt": "2026-05-21T01:59:11Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera exposure::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6761836595::camera exposure::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6761836595",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6761836595::camera monitor::us::iphone",
+            "keyword": "camera monitor",
+            "lastRefreshAt": "2026-05-21T01:59:11Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera monitor::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6761836595::camera monitor::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6761836595",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6761836595::cinema camera::us::iphone",
+            "keyword": "cinema camera",
+            "lastRefreshAt": "2026-05-21T01:59:11Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "cinema camera::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6761836595::cinema camera::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6761836595",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6761836595::cinematography tools::us::iphone",
+            "keyword": "cinematography tools",
+            "lastRefreshAt": "2026-05-21T01:59:12Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "cinematography tools::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6761836595::cinematography tools::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  },
+  {
+    "appStoreID": 6754059256,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::ai transcription::us::iphone",
+          "keyword": "ai transcription",
+          "lastRefreshAt": "2026-05-21T01:59:13Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "ai transcription::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::ai transcription::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::audio notes::us::iphone",
+          "keyword": "audio notes",
+          "lastRefreshAt": "2026-05-21T01:59:14Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "audio notes::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::audio notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::audio recorder::us::iphone",
+          "keyword": "audio recorder",
+          "lastRefreshAt": "2026-05-21T01:59:14Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "audio recorder::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::audio recorder::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::dictation notes::us::iphone",
+          "keyword": "dictation notes",
+          "lastRefreshAt": "2026-05-21T01:59:14Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "dictation notes::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::dictation notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::interview recorder::us::iphone",
+          "keyword": "interview recorder",
+          "lastRefreshAt": "2026-05-21T01:59:14Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "interview recorder::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::interview recorder::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::lecture notes::us::iphone",
+          "keyword": "lecture notes",
+          "lastRefreshAt": "2026-05-21T01:58:56Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "lecture notes::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::lecture notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::markdown editor::us::iphone",
+          "keyword": "markdown editor",
+          "lastRefreshAt": "2026-05-21T01:58:57Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown editor::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::markdown editor::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::markdown notes::us::iphone",
+          "keyword": "markdown notes",
+          "lastRefreshAt": "2026-05-21T01:58:57Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown notes::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::markdown notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::markdown voice::us::iphone",
+          "keyword": "markdown voice",
+          "lastRefreshAt": "2026-05-21T01:58:57Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown voice::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::markdown voice::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::markdown voice memos::us::iphone",
+          "keyword": "markdown voice memos",
+          "lastRefreshAt": "2026-05-21T01:58:57Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown voice memos::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::markdown voice memos::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::meeting notes::us::iphone",
+          "keyword": "meeting notes",
+          "lastRefreshAt": "2026-05-21T01:58:58Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "meeting notes::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::meeting notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::memo recorder::us::iphone",
+          "keyword": "memo recorder",
+          "lastRefreshAt": "2026-05-21T01:58:58Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "memo recorder::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::memo recorder::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::note taking::us::iphone",
+          "keyword": "note taking",
+          "lastRefreshAt": "2026-05-21T01:58:58Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "note taking::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::note taking::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::productivity notes::us::iphone",
+          "keyword": "productivity notes",
+          "lastRefreshAt": "2026-05-21T01:58:59Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "productivity notes::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::productivity notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::quick notes::us::iphone",
+          "keyword": "quick notes",
+          "lastRefreshAt": "2026-05-21T01:58:59Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "quick notes::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::quick notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::record notes::us::iphone",
+          "keyword": "record notes",
+          "lastRefreshAt": "2026-05-21T01:59:00Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "record notes::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::record notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::speech to text notes::us::iphone",
+          "keyword": "speech to text notes",
+          "lastRefreshAt": "2026-05-21T01:59:00Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "speech to text notes::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::speech to text notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::spoken notes::us::iphone",
+          "keyword": "spoken notes",
+          "lastRefreshAt": "2026-05-21T01:59:01Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "spoken notes::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::spoken notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::text notes::us::iphone",
+          "keyword": "text notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "text notes::us::iphone",
+          "statusMessage": "Ranking failed to refresh. Apple is rate-limiting the request. Try again shortly.",
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::text notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::transcribe audio::us::iphone",
+          "keyword": "transcribe audio",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "transcribe audio::us::iphone",
+          "statusMessage": "Ranking failed to refresh. Apple is rate-limiting the request. Try again shortly.",
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::transcribe audio::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::transcription notes::us::iphone",
+          "keyword": "transcription notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "transcription notes::us::iphone",
+          "statusMessage": "Ranking failed to refresh. Apple is rate-limiting the request. Try again shortly.",
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::transcription notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::voice journal::us::iphone",
+          "keyword": "voice journal",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "voice journal::us::iphone",
+          "statusMessage": "Ranking failed to refresh. Apple is rate-limiting the request. Try again shortly.",
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::voice journal::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::voice memos::us::iphone",
+          "keyword": "voice memos",
+          "lastRefreshAt": "2026-05-21T01:59:01Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "voice memos::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::voice memos::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::voice notes::us::iphone",
+          "keyword": "voice notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "voice notes::us::iphone",
+          "statusMessage": "Ranking failed to refresh. Apple is rate-limiting the request. Try again shortly.",
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::voice notes::us::iphone"
+        },
+        {
+          "appStoreID": "6754059256",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6754059256::voice recorder::us::iphone",
+          "keyword": "voice recorder",
+          "lastRefreshAt": "2026-05-21T01:59:01Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "voice recorder::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6754059256::voice recorder::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "Markdown Voice Memos",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6754059256",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6754059256::ai transcription::us::iphone",
+            "keyword": "ai transcription",
+            "lastRefreshAt": "2026-05-21T01:59:13Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "ai transcription::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6754059256::ai transcription::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6754059256",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6754059256::audio notes::us::iphone",
+            "keyword": "audio notes",
+            "lastRefreshAt": "2026-05-21T01:59:14Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "audio notes::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6754059256::audio notes::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6754059256",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6754059256::audio recorder::us::iphone",
+            "keyword": "audio recorder",
+            "lastRefreshAt": "2026-05-21T01:59:14Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "audio recorder::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6754059256::audio recorder::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6754059256",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6754059256::dictation notes::us::iphone",
+            "keyword": "dictation notes",
+            "lastRefreshAt": "2026-05-21T01:59:14Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "dictation notes::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6754059256::dictation notes::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6754059256",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6754059256::interview recorder::us::iphone",
+            "keyword": "interview recorder",
+            "lastRefreshAt": "2026-05-21T01:59:14Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "interview recorder::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6754059256::interview recorder::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  },
+  {
+    "appStoreID": 6738813357,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::checklist widget::us::iphone",
+          "keyword": "checklist widget",
+          "lastRefreshAt": "2026-05-21T01:59:16Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "checklist widget::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::checklist widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::daily tasks::us::iphone",
+          "keyword": "daily tasks",
+          "lastRefreshAt": "2026-05-21T01:59:16Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "daily tasks::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::daily tasks::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::home screen notes::us::iphone",
+          "keyword": "home screen notes",
+          "lastRefreshAt": "2026-05-21T01:59:16Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "home screen notes::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::home screen notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::lock screen widget::us::iphone",
+          "keyword": "lock screen widget",
+          "lastRefreshAt": "2026-05-21T01:59:16Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "lock screen widget::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::lock screen widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::markdown editor::us::iphone",
+          "keyword": "markdown editor",
+          "lastRefreshAt": "2026-05-21T01:59:17Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown editor::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::markdown editor::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::markdown notes::us::iphone",
+          "keyword": "markdown notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::markdown notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::markdown tasks::us::iphone",
+          "keyword": "markdown tasks",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown tasks::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::markdown tasks::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::markdown widget::us::iphone",
+          "keyword": "markdown widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::markdown widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::markdown widget tasks notes::us::iphone",
+          "keyword": "markdown widget tasks notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "markdown widget tasks notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::markdown widget tasks notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::minimal notes::us::iphone",
+          "keyword": "minimal notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "minimal notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::minimal notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::note widget::us::iphone",
+          "keyword": "note widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "note widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::note widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::notes widget::us::iphone",
+          "keyword": "notes widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "notes widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::notes widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::plain text notes::us::iphone",
+          "keyword": "plain text notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "plain text notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::plain text notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::productivity widget::us::iphone",
+          "keyword": "productivity widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "productivity widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::productivity widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::quick notes::us::iphone",
+          "keyword": "quick notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "quick notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::quick notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::reminder widget::us::iphone",
+          "keyword": "reminder widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "reminder widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::reminder widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::simple tasks::us::iphone",
+          "keyword": "simple tasks",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "simple tasks::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::simple tasks::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::sticky notes::us::iphone",
+          "keyword": "sticky notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "sticky notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::sticky notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::task list::us::iphone",
+          "keyword": "task list",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "task list::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::task list::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::task widget::us::iphone",
+          "keyword": "task widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "task widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::task widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::tasks notes::us::iphone",
+          "keyword": "tasks notes",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "tasks notes::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::tasks notes::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::text widget::us::iphone",
+          "keyword": "text widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "text widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::text widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::todo list::us::iphone",
+          "keyword": "todo list",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "todo list::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::todo list::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::todo widget::us::iphone",
+          "keyword": "todo widget",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "todo widget::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::todo widget::us::iphone"
+        },
+        {
+          "appStoreID": "6738813357",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6738813357::widget tasks::us::iphone",
+          "keyword": "widget tasks",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "widget tasks::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6738813357::widget tasks::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "Markdown Widget Tasks Notes",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6738813357",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6738813357::checklist widget::us::iphone",
+            "keyword": "checklist widget",
+            "lastRefreshAt": "2026-05-21T01:59:16Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "checklist widget::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6738813357::checklist widget::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6738813357",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6738813357::daily tasks::us::iphone",
+            "keyword": "daily tasks",
+            "lastRefreshAt": "2026-05-21T01:59:16Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "daily tasks::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6738813357::daily tasks::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6738813357",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6738813357::home screen notes::us::iphone",
+            "keyword": "home screen notes",
+            "lastRefreshAt": "2026-05-21T01:59:16Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "home screen notes::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6738813357::home screen notes::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6738813357",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6738813357::lock screen widget::us::iphone",
+            "keyword": "lock screen widget",
+            "lastRefreshAt": "2026-05-21T01:59:16Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "lock screen widget::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6738813357::lock screen widget::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6738813357",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6738813357::markdown editor::us::iphone",
+            "keyword": "markdown editor",
+            "lastRefreshAt": "2026-05-21T01:59:17Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "markdown editor::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6738813357::markdown editor::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  },
+  {
+    "appStoreID": 6477829631,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::album cleaner::us::iphone",
+          "keyword": "album cleaner",
+          "lastRefreshAt": "2026-05-21T01:59:23Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "album cleaner::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::album cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::camera roll cleaner::us::iphone",
+          "keyword": "camera roll cleaner",
+          "lastRefreshAt": "2026-05-21T01:59:23Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera roll cleaner::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::camera roll cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::camera roll cleanup::us::iphone",
+          "keyword": "camera roll cleanup",
+          "lastRefreshAt": "2026-05-21T01:59:23Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera roll cleanup::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::camera roll cleanup::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::clean camera roll::us::iphone",
+          "keyword": "clean camera roll",
+          "lastRefreshAt": "2026-05-21T01:59:23Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "clean camera roll::us::iphone",
+          "resultCount": 22,
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::clean camera roll::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::clean photos::us::iphone",
+          "keyword": "clean photos",
+          "lastRefreshAt": "2026-05-21T01:59:23Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "clean photos::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::clean photos::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::declutter photos::us::iphone",
+          "keyword": "declutter photos",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "declutter photos::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::declutter photos::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::delete duplicate photos::us::iphone",
+          "keyword": "delete duplicate photos",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "delete duplicate photos::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::delete duplicate photos::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::delete photos::us::iphone",
+          "keyword": "delete photos",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "delete photos::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::delete photos::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::duplicate photo cleaner::us::iphone",
+          "keyword": "duplicate photo cleaner",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "duplicate photo cleaner::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::duplicate photo cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::gallery cleaner::us::iphone",
+          "keyword": "gallery cleaner",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "gallery cleaner::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::gallery cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::iphone photo cleaner::us::iphone",
+          "keyword": "iphone photo cleaner",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "iphone photo cleaner::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::iphone photo cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo cleaner::us::iphone",
+          "keyword": "photo cleaner",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo cleaner::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo cleaner swipe::us::iphone",
+          "keyword": "photo cleaner swipe",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo cleaner swipe::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo cleaner swipe::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo cleanup::us::iphone",
+          "keyword": "photo cleanup",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo cleanup::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo cleanup::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo delete app::us::iphone",
+          "keyword": "photo delete app",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo delete app::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo delete app::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo manager::us::iphone",
+          "keyword": "photo manager",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo manager::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo manager::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo organizer::us::iphone",
+          "keyword": "photo organizer",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo organizer::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo organizer::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo sorter::us::iphone",
+          "keyword": "photo sorter",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo sorter::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo sorter::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photo storage::us::iphone",
+          "keyword": "photo storage",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photo storage::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photo storage::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::photocleanerswipe::us::iphone",
+          "keyword": "photocleanerswipe",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "photocleanerswipe::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::photocleanerswipe::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::picture cleaner::us::iphone",
+          "keyword": "picture cleaner",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "picture cleaner::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::picture cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::storage cleaner::us::iphone",
+          "keyword": "storage cleaner",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "storage cleaner::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::storage cleaner::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::swipe delete photos::us::iphone",
+          "keyword": "swipe delete photos",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "swipe delete photos::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::swipe delete photos::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::swipe photo::us::iphone",
+          "keyword": "swipe photo",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "swipe photo::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::swipe photo::us::iphone"
+        },
+        {
+          "appStoreID": "6477829631",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6477829631::swipe to delete::us::iphone",
+          "keyword": "swipe to delete",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "swipe to delete::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6477829631::swipe to delete::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "PhotoCleanerSwipe",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6477829631",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6477829631::album cleaner::us::iphone",
+            "keyword": "album cleaner",
+            "lastRefreshAt": "2026-05-21T01:59:23Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "album cleaner::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6477829631::album cleaner::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6477829631",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6477829631::camera roll cleaner::us::iphone",
+            "keyword": "camera roll cleaner",
+            "lastRefreshAt": "2026-05-21T01:59:23Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera roll cleaner::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6477829631::camera roll cleaner::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6477829631",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6477829631::camera roll cleanup::us::iphone",
+            "keyword": "camera roll cleanup",
+            "lastRefreshAt": "2026-05-21T01:59:23Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera roll cleanup::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6477829631::camera roll cleanup::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6477829631",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6477829631::clean camera roll::us::iphone",
+            "keyword": "clean camera roll",
+            "lastRefreshAt": "2026-05-21T01:59:23Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "clean camera roll::us::iphone",
+            "resultCount": 22,
+            "storefront": "us",
+            "trackIdentityKey": "6477829631::clean camera roll::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6477829631",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6477829631::clean photos::us::iphone",
+            "keyword": "clean photos",
+            "lastRefreshAt": "2026-05-21T01:59:23Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "clean photos::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6477829631::clean photos::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  },
+  {
+    "appStoreID": 6744284795,
+    "keywords": {
+      "items": [
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::camera app::us::iphone",
+          "keyword": "camera app",
+          "lastRefreshAt": "2026-05-21T01:59:26Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera app::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::camera app::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::camera controls::us::iphone",
+          "keyword": "camera controls",
+          "lastRefreshAt": "2026-05-21T01:59:26Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera controls::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::camera controls::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::camera monitor::us::iphone",
+          "keyword": "camera monitor",
+          "lastRefreshAt": "2026-05-21T01:59:26Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera monitor::us::iphone",
+          "resultCount": 24,
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::camera monitor::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::camera spencer::us::iphone",
+          "keyword": "camera spencer",
+          "lastRefreshAt": "2026-05-21T01:59:26Z",
+          "latestRank": 1,
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "camera spencer::us::iphone",
+          "resultCount": 25,
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::camera spencer::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::cinema camera::us::iphone",
+          "keyword": "cinema camera",
+          "lastRefreshAt": "2026-05-21T01:59:26Z",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "cinema camera::us::iphone",
+          "resultCount": 23,
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::cinema camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::exposure camera::us::iphone",
+          "keyword": "exposure camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "exposure camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::exposure camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::filmmaker camera::us::iphone",
+          "keyword": "filmmaker camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "filmmaker camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::filmmaker camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::filmmaking app::us::iphone",
+          "keyword": "filmmaking app",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "filmmaking app::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::filmmaking app::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::frame guides::us::iphone",
+          "keyword": "frame guides",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "frame guides::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::frame guides::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::iphone video camera::us::iphone",
+          "keyword": "iphone video camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "iphone video camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::iphone video camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::log video::us::iphone",
+          "keyword": "log video",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "log video::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::log video::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::manual camera::us::iphone",
+          "keyword": "manual camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "manual camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::manual camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::manual focus camera::us::iphone",
+          "keyword": "manual focus camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "manual focus camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::manual focus camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::manual video::us::iphone",
+          "keyword": "manual video",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "manual video::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::manual video::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::pro camera::us::iphone",
+          "keyword": "pro camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "pro camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::pro camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::pro video camera::us::iphone",
+          "keyword": "pro video camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "pro video camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::pro video camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::professional camera::us::iphone",
+          "keyword": "professional camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "professional camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::professional camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::provideo camera::us::iphone",
+          "keyword": "provideo camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "provideo camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::provideo camera::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::provideo camera spencer::us::iphone",
+          "keyword": "provideo camera spencer",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "provideo camera spencer::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::provideo camera spencer::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::shutter angle::us::iphone",
+          "keyword": "shutter angle",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "shutter angle::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::shutter angle::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::video camera app::us::iphone",
+          "keyword": "video camera app",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video camera app::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::video camera app::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::video production::us::iphone",
+          "keyword": "video production",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video production::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::video production::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::video recording::us::iphone",
+          "keyword": "video recording",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video recording::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::video recording::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::video tools::us::iphone",
+          "keyword": "video tools",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "video tools::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::video tools::us::iphone"
+        },
+        {
+          "appStoreID": "6744284795",
+          "createdAt": "2026-05-21T01:53:31Z",
+          "id": "6744284795::white balance camera::us::iphone",
+          "keyword": "white balance camera",
+          "notes": "",
+          "platform": "iphone",
+          "queryKey": "white balance camera::us::iphone",
+          "storefront": "us",
+          "trackIdentityKey": "6744284795::white balance camera::us::iphone"
+        }
+      ],
+      "total": 25
+    },
+    "name": "ProVideo Camera Spencer",
+    "refresh": {
+      "outcomes": [
+        {
+          "track": {
+            "appStoreID": "6744284795",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6744284795::camera app::us::iphone",
+            "keyword": "camera app",
+            "lastRefreshAt": "2026-05-21T01:59:26Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera app::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6744284795::camera app::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6744284795",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6744284795::camera controls::us::iphone",
+            "keyword": "camera controls",
+            "lastRefreshAt": "2026-05-21T01:59:26Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera controls::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6744284795::camera controls::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6744284795",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6744284795::camera monitor::us::iphone",
+            "keyword": "camera monitor",
+            "lastRefreshAt": "2026-05-21T01:59:26Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera monitor::us::iphone",
+            "resultCount": 24,
+            "storefront": "us",
+            "trackIdentityKey": "6744284795::camera monitor::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6744284795",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6744284795::camera spencer::us::iphone",
+            "keyword": "camera spencer",
+            "lastRefreshAt": "2026-05-21T01:59:26Z",
+            "latestRank": 1,
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "camera spencer::us::iphone",
+            "resultCount": 25,
+            "storefront": "us",
+            "trackIdentityKey": "6744284795::camera spencer::us::iphone"
+          }
+        },
+        {
+          "track": {
+            "appStoreID": "6744284795",
+            "createdAt": "2026-05-21T01:53:31Z",
+            "id": "6744284795::cinema camera::us::iphone",
+            "keyword": "cinema camera",
+            "lastRefreshAt": "2026-05-21T01:59:26Z",
+            "notes": "",
+            "platform": "iphone",
+            "queryKey": "cinema camera::us::iphone",
+            "resultCount": 23,
+            "storefront": "us",
+            "trackIdentityKey": "6744284795::cinema camera::us::iphone"
+          }
+        }
+      ],
+      "summary": {
+        "failed": 0,
+        "inserted": 0,
+        "refreshed": 5,
+        "skipped": 20,
+        "updated": 0
+      }
+    }
+  }
+]

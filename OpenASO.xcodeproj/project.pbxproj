@@ -554,6 +554,14 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
+		C0DEC0DE0000000000000010 /* MCP */ = {
+			isa = PBXGroup;
+			children = (
+				C0DEC0DE0000000000000011 /* MCPServerSheet.swift */,
+			);
+			path = MCP;
+			sourceTree = "<group>";
+		};
 		C10000000000000000000001 /* AppDetail */ = {
 			isa = PBXGroup;
 			children = (
@@ -608,14 +616,6 @@
 				04E8C4E18F1A4D519C0A110D /* SettingsView.swift */,
 			);
 			path = Settings;
-			sourceTree = "<group>";
-		};
-		C0DEC0DE0000000000000010 /* MCP */ = {
-			isa = PBXGroup;
-			children = (
-				C0DEC0DE0000000000000011 /* MCPServerSheet.swift */,
-			);
-			path = MCP;
 			sourceTree = "<group>";
 		};
 		C5A400000000000000000005 /* Utilities */ = {
@@ -1053,7 +1053,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 5;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 85BF4D5D6B;
+				DEVELOPMENT_TEAM = 3B883XKLK8;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OpenASO/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "OpenASO Dev";
@@ -1282,7 +1282,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 5;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = 85BF4D5D6B;
+				DEVELOPMENT_TEAM = 3B883XKLK8;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = OpenASO/Info.plist;
