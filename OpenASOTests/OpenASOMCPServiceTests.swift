@@ -41,6 +41,27 @@ struct OpenASOMCPServiceTests {
     }
 
     @Test
+    func removeTrackedAppDeletesOnlyTheRequestedTrackedApp() async throws {
+        let context = try MCPTestContext()
+        try context.insertTrackedApp(appStoreID: 123, name: "Competitor")
+        try context.insertTrackedApp(appStoreID: 456, name: "Owned App")
+        _ = try await context.service.addKeywords(
+            appStoreID: 123,
+            keywords: ["photo cleaner"],
+            storefronts: ["us"],
+            platform: "iphone"
+        )
+
+        let removed = try await context.service.removeTrackedApp(appStoreID: 123)
+
+        #expect(removed.appStoreID == "123")
+        #expect(removed.name == "Competitor")
+        #expect(removed.removedKeywordCount == 1)
+        let remaining = try await context.service.listApps()
+        #expect(remaining.items.map(\.appStoreID) == ["456"])
+    }
+
+    @Test
     func addKeywordsSkipsDuplicatesAndUpdatesOnlyMatchingNotes() async throws {
         let context = try MCPTestContext()
         let service = context.service

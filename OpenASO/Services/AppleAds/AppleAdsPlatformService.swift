@@ -36,6 +36,58 @@ struct AppleAdsPlatformCampaignSummary: Codable, Equatable, Identifiable, Sendab
     let modifiedAt: Date?
 }
 
+enum AppleAdsPromotedObjectType: String, Codable, CaseIterable, Identifiable, Sendable {
+    case app = "APPSTORE_APP"
+    case brand = "BUSINESS_BRAND"
+
+    var id: String { rawValue }
+    var title: String { self == .app ? "App Store App" : "Apple Maps Brand" }
+}
+
+enum AppleAdsImpressionShareReportType: String, Codable, CaseIterable, Identifiable, Sendable {
+    case firstSlot = "FIRST_SLOT"
+    case allSlots = "ALL_SLOTS"
+
+    var id: String { rawValue }
+    var title: String { self == .firstSlot ? "First Ad Position" : "All Ad Positions" }
+}
+
+struct AppleAdsImpressionShareSummary: Codable, Equatable, Identifiable, Sendable {
+    let day: String?
+    let week: String?
+    let appName: String
+    let promotedObjectID: String
+    let countryOrRegion: String
+    let searchTerm: String
+    let lowShare: Double?
+    let highShare: Double?
+    let rank: Int?
+    let searchPopularity: Int?
+
+    var id: String {
+        [promotedObjectID, countryOrRegion, searchTerm, day ?? week ?? ""]
+            .joined(separator: "|")
+    }
+}
+
+struct AppleAdsRecommendationSummary: Codable, Equatable, Identifiable, Sendable {
+    enum Kind: String, Codable, Sendable {
+        case dailyBudget = "Daily Budget"
+        case targetCPA = "Target CPA"
+    }
+
+    let id: String
+    let kind: Kind
+    let campaignID: Int64?
+    let campaignName: String
+    let state: String?
+    let currentAmount: String?
+    let recommendedAmount: String?
+    let expectedInstalls: Int64?
+    let expectedSpend: String?
+    let expiresAt: Date?
+}
+
 struct AppleAdsSearchTermPopularity: Codable, Equatable, Identifiable, Sendable {
     let searchTerm: String
     let countryOrRegion: String
@@ -147,12 +199,48 @@ protocol AppleAdsPlatformAPI: Sendable {
         limit: Int
     ) async throws -> [AppleAdsPlatformCampaignSummary]
 
+    func impressionShare(
+        promotedObjectID: String,
+        countryOrRegion: String?,
+        window: AppleAdsSearchTermPopularityWindow,
+        reportType: AppleAdsImpressionShareReportType,
+        using credentials: AppleAdsCredentials
+    ) async throws -> [AppleAdsImpressionShareSummary]
+
+    func recommendations(
+        promotedObjectID: String,
+        promotedObjectType: AppleAdsPromotedObjectType,
+        using credentials: AppleAdsCredentials,
+        limit: Int
+    ) async throws -> [AppleAdsRecommendationSummary]
+
     func searchTermPopularity(
         for searchTerms: [String],
         countryOrRegion: String,
         window: AppleAdsSearchTermPopularityWindow,
         using credentials: AppleAdsCredentials
     ) async throws -> [AppleAdsSearchTermPopularity]
+}
+
+extension AppleAdsPlatformAPI {
+    func impressionShare(
+        promotedObjectID: String,
+        countryOrRegion: String?,
+        window: AppleAdsSearchTermPopularityWindow,
+        reportType: AppleAdsImpressionShareReportType,
+        using credentials: AppleAdsCredentials
+    ) async throws -> [AppleAdsImpressionShareSummary] {
+        throw OpenASOError.providerUnavailable("Impression Share is unavailable in this provider.")
+    }
+
+    func recommendations(
+        promotedObjectID: String,
+        promotedObjectType: AppleAdsPromotedObjectType,
+        using credentials: AppleAdsCredentials,
+        limit: Int
+    ) async throws -> [AppleAdsRecommendationSummary] {
+        throw OpenASOError.providerUnavailable("Recommendations are unavailable in this provider.")
+    }
 }
 
 struct OfficialAppleAdsPlatformAPI: AppleAdsPlatformAPI {
@@ -254,6 +342,223 @@ struct OfficialAppleAdsPlatformAPI: AppleAdsPlatformAPI {
             let encodedObjects = try JSONEncoder().encode(payload.value1.result ?? [])
             return try Self.campaignSummaries(fromEncodedObjects: encodedObjects)
         }
+    }
+
+    func impressionShare(
+        promotedObjectID: String,
+        countryOrRegion: String?,
+        window: AppleAdsSearchTermPopularityWindow,
+        reportType: AppleAdsImpressionShareReportType,
+        using credentials: AppleAdsCredentials
+    ) async throws -> [AppleAdsImpressionShareSummary] {
+        let objectID = try Self.requiredPromotedObjectID(promotedObjectID)
+        let credentials = try await credentialsWithAccount(try validated(credentials))
+        let accountID = try requiredAdAccountID(from: credentials)
+        let countryCode = countryOrRegion?
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+            .uppercased()
+        if let countryCode, !countryCode.isEmpty, countryCode.count != 2 {
+            throw OpenASOError.providerUnavailable(
+                "Enter a two-letter Apple Ads country or region code."
+            )
+        }
+
+        return try await perform(credentials: credentials) { client in
+            var rows: [AppleAdsImpressionShareSummary] = []
+            var offset = 0
+            let pageSize = 5_000
+            while true {
+                try Task.checkCancellation()
+                let request = try Self.impressionShareRequest(
+                    promotedObjectID: objectID,
+                    countryCode: countryCode?.nilIfEmpty,
+                    window: window,
+                    reportType: reportType,
+                    offset: offset,
+                    pageSize: pageSize
+                )
+                let output = try await client.impressionShareQuery(.init(
+                    headers: .init(xApContext: XApContext(adAccountID: accountID).rawValue),
+                    body: .json(request)
+                ))
+                let payload = try output.ok.body.json
+                let page = payload.result?.rows ?? []
+                rows.append(contentsOf: page.compactMap(Self.impressionShareSummary))
+
+                offset += page.count
+                let totalCount = payload.pagination?.totalCount ?? page.count
+                if page.isEmpty || offset >= totalCount || page.count < pageSize { break }
+            }
+            return rows.sorted {
+                ($0.week ?? $0.day ?? "", $0.searchTerm) >
+                    ($1.week ?? $1.day ?? "", $1.searchTerm)
+            }
+        }
+    }
+
+    func recommendations(
+        promotedObjectID: String,
+        promotedObjectType: AppleAdsPromotedObjectType,
+        using credentials: AppleAdsCredentials,
+        limit: Int = 100
+    ) async throws -> [AppleAdsRecommendationSummary] {
+        let objectID = try Self.requiredPromotedObjectID(promotedObjectID)
+        let credentials = try await credentialsWithAccount(try validated(credentials))
+        let accountID = try requiredAdAccountID(from: credentials)
+        let request = Self.recommendationRequest(
+            promotedObjectID: objectID,
+            promotedObjectType: promotedObjectType,
+            limit: limit
+        )
+
+        return try await perform(credentials: credentials) { client in
+            async let dailyBudgetOutput = client.queryDailyBudgetRecommendations(.init(
+                headers: .init(xApContext: XApContext(adAccountID: accountID).rawValue),
+                body: .json(request)
+            ))
+            let dailyBudgetPayload = try await dailyBudgetOutput.ok.body.json
+            let dailyBudget = (dailyBudgetPayload.value2.result ?? []).compactMap {
+                Self.dailyBudgetRecommendationSummary($0)
+            }
+
+            guard promotedObjectType == .app else { return dailyBudget }
+
+            let targetCPAOutput = try await client.queryTargetCpaRecommendations(.init(
+                headers: .init(xApContext: XApContext(adAccountID: accountID).rawValue),
+                body: .json(request)
+            ))
+            let targetCPAPayload = try targetCPAOutput.ok.body.json
+            return (dailyBudget + (targetCPAPayload.value2.result ?? []).compactMap {
+                Self.targetCPARecommendationSummary($0)
+            })
+            .sorted { ($0.campaignName, $0.kind.rawValue) < ($1.campaignName, $1.kind.rawValue) }
+        }
+    }
+
+    static func impressionShareRequest(
+        promotedObjectID: String,
+        countryCode: String?,
+        window: AppleAdsSearchTermPopularityWindow,
+        reportType: AppleAdsImpressionShareReportType,
+        offset: Int,
+        pageSize: Int
+    ) throws -> Components.Schemas.ImpressionShareQueryRequest {
+        var filters: [Components.Schemas.Filter] = [
+            .init(
+                field: "promotedObjectId",
+                _operator: .equals,
+                value: try OpenAPIValueContainer(unvalidatedValue: promotedObjectID)
+            ),
+        ]
+        if let countryCode {
+            filters.append(.init(
+                field: "countryOrRegion",
+                _operator: .equals,
+                value: try OpenAPIValueContainer(unvalidatedValue: countryCode)
+            ))
+        }
+        return .init(
+            filters: filters,
+            sorting: nil,
+            timeRange: .init(
+                start: window.start,
+                end: window.end,
+                timeZone: .utc,
+                granularity: .weeklySunSat
+            ),
+            pagination: .init(offset: offset, pageSize: min(5_000, max(1, pageSize))),
+            options: .init(impressionShareReportType: .init(rawValue: reportType.rawValue))
+        )
+    }
+
+    static func recommendationRequest(
+        promotedObjectID: String,
+        promotedObjectType: AppleAdsPromotedObjectType,
+        limit: Int
+    ) -> Components.Schemas.RecommendationQueryRequest {
+        .init(
+            pagination: .init(offset: 0, pageSize: Int32(max(1, min(limit, 1_000)))),
+            sorting: nil,
+            filters: [
+                .init(field: "promotedObjectId", _operator: .equals, value: [promotedObjectID]),
+                .init(
+                    field: "promotedObjectType",
+                    _operator: .equals,
+                    value: [promotedObjectType.rawValue]
+                ),
+            ]
+        )
+    }
+
+    private static func requiredPromotedObjectID(_ value: String) throws -> String {
+        let value = value.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !value.isEmpty else {
+            throw OpenASOError.providerUnavailable(
+                "Enter an app Adam ID or Apple Maps brand ID."
+            )
+        }
+        return value
+    }
+
+    private static func impressionShareSummary(
+        _ row: Components.Schemas.ImpressionShareRow
+    ) -> AppleAdsImpressionShareSummary? {
+        guard let objectID = row.promotedObjectId?.nilIfEmpty,
+              let term = row.searchTerm?.nilIfEmpty
+        else { return nil }
+        return AppleAdsImpressionShareSummary(
+            day: row.day,
+            week: row.week,
+            appName: row.appName ?? "",
+            promotedObjectID: objectID,
+            countryOrRegion: row.countryOrRegion ?? "",
+            searchTerm: term,
+            lowShare: row.lowImpressionShare,
+            highShare: row.highImpressionShare,
+            rank: row.rank,
+            searchPopularity: row.searchPopularity1to5
+        )
+    }
+
+    private static func money(_ value: Components.Schemas.RecommendationMoney?) -> String? {
+        guard let value else { return nil }
+        return "\(value.currency) \(value.amount)"
+    }
+
+    private static func dailyBudgetRecommendationSummary(
+        _ value: Components.Schemas.DailyCapRecommendation
+    ) -> AppleAdsRecommendationSummary? {
+        guard let id = value.id?.nilIfEmpty else { return nil }
+        return AppleAdsRecommendationSummary(
+            id: id,
+            kind: .dailyBudget,
+            campaignID: value.campaignId,
+            campaignName: value.campaignName ?? "Campaign \(value.campaignId.map(String.init) ?? "—")",
+            state: value.state?.rawValue,
+            currentAmount: money(value.dailyBudget),
+            recommendedAmount: money(value.suggestedDailyBudgetAmount),
+            expectedInstalls: value.expectedInstalls,
+            expectedSpend: money(value.expectedSpend),
+            expiresAt: value.expirationTime
+        )
+    }
+
+    private static func targetCPARecommendationSummary(
+        _ value: Components.Schemas.TargetCpaRecommendation
+    ) -> AppleAdsRecommendationSummary? {
+        guard let id = value.id?.nilIfEmpty else { return nil }
+        return AppleAdsRecommendationSummary(
+            id: id,
+            kind: .targetCPA,
+            campaignID: value.campaignId,
+            campaignName: value.campaignName ?? "Campaign \(value.campaignId.map(String.init) ?? "—")",
+            state: value.state?.rawValue,
+            currentAmount: money(value.averageCPA),
+            recommendedAmount: money(value.recommendedTargetCPA),
+            expectedInstalls: value.expectedInstalls,
+            expectedSpend: money(value.expectedSpend),
+            expiresAt: value.expirationTime
+        )
     }
 
     static func campaignSummaries(

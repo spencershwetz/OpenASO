@@ -200,6 +200,12 @@ struct OpenASOMCPServerFactory: Sendable {
             )
             return try Self.toolResult(result)
 
+        case "remove_tracked_app":
+            let result = try await service.removeTrackedApp(
+                appStoreID: try arguments.requiredInt64("appStoreID")
+            )
+            return try Self.toolResult(result)
+
         case "get_app_overview":
             let result = try await service.getAppOverview(appStoreID: try arguments.requiredInt64("appStoreID"))
             return try Self.toolResult(result)
@@ -553,6 +559,10 @@ private extension OpenASOMCPServerFactory {
                 required: ["appStoreID"],
                 optional: ["appStoreID": .integer, "storefront": .string]
             ), readOnly: false, destructive: false, idempotent: false, openWorld: true),
+            tool("remove_tracked_app", "Stop tracking an app and remove its app-specific keyword tracks. Shared catalog and ranking evidence remains available to other tracked apps.", schema(
+                required: ["appStoreID"],
+                optional: ["appStoreID": .integer]
+            ), readOnly: false, destructive: true, idempotent: false),
             tool("get_app_overview", "Get catalog metadata, ratings, reviews, keywords, screenshots, and competitor evidence.", appIDSchema, readOnly: true),
             tool("list_reviews", "List stored App Store reviews with filters and pagination.", schema(
                 required: ["appStoreID"],

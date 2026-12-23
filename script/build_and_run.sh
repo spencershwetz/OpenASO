@@ -10,11 +10,16 @@ if [[ "$CONFIGURATION" == "Debug" && "${BUNDLE_ID:-}" == "com.thirdtech.openaso"
   BUNDLE_ID="com.thirdtech.openaso.dev"
 fi
 ARCH="${OPENASO_ARCH:-$(uname -m)}"
+if [[ "$CONFIGURATION" == "Debug" ]]; then
+  CODE_SIGNING_ALLOWED="${CODE_SIGNING_ALLOWED:-NO}"
+else
+  CODE_SIGNING_ALLOWED="${CODE_SIGNING_ALLOWED:-YES}"
+fi
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PROJECT_PATH="$ROOT_DIR/OpenASO.xcodeproj"
 BUILD_DIR="$ROOT_DIR/Build"
-APP_BUNDLE="$BUILD_DIR/Products/$CONFIGURATION/$APP_NAME.app"
+APP_BUNDLE="$BUILD_DIR/Build/Products/$CONFIGURATION/$APP_NAME.app"
 APP_BINARY="$APP_BUNDLE/Contents/MacOS/$APP_NAME"
 
 cd "$ROOT_DIR"
@@ -49,6 +54,7 @@ build_app() {
     -configuration "$CONFIGURATION" \
     -derivedDataPath "$BUILD_DIR" \
     -destination "platform=macOS,arch=$ARCH" \
+    CODE_SIGNING_ALLOWED="$CODE_SIGNING_ALLOWED" \
     build
 }
 

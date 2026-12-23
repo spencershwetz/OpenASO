@@ -96,6 +96,42 @@ struct AppleAdsPlatformServiceTests {
     }
 
     @Test
+    func impressionShareRequestIncludesRequiredAppFilterAndAllSlotsOption() throws {
+        let request = try OfficialAppleAdsPlatformAPI.impressionShareRequest(
+            promotedObjectID: "123456789",
+            countryCode: "US",
+            window: .init(start: "2026-07-12", end: "2026-08-08"),
+            reportType: .allSlots,
+            offset: 0,
+            pageSize: 5_000
+        )
+        let data = try JSONEncoder().encode(request)
+        let json = String(decoding: data, as: UTF8.self)
+
+        #expect(json.contains("promotedObjectId"))
+        #expect(json.contains("123456789"))
+        #expect(json.contains("countryOrRegion"))
+        #expect(json.contains("ALL_SLOTS"))
+        #expect(json.contains("WEEKLY_SUN_SAT"))
+    }
+
+    @Test
+    func recommendationRequestScopesResultsToPromotedObject() throws {
+        let request = OfficialAppleAdsPlatformAPI.recommendationRequest(
+            promotedObjectID: "123456789",
+            promotedObjectType: .app,
+            limit: 100
+        )
+        let data = try JSONEncoder().encode(request)
+        let json = String(decoding: data, as: UTF8.self)
+
+        #expect(json.contains("promotedObjectId"))
+        #expect(json.contains("123456789"))
+        #expect(json.contains("promotedObjectType"))
+        #expect(json.contains("APPSTORE_APP"))
+    }
+
+    @Test
     func campaignSummariesDecodeAppleFractionalSecondDates() throws {
         let data = Data(
             #"""

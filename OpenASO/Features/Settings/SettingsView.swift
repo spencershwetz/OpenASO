@@ -181,7 +181,10 @@ struct SettingsView: View {
 
             HStack(spacing: 10) {
                 Button(mcpPrimaryActionTitle, action: toggleMCPServer)
-                    .disabled(services.mcpServerController.state.isBusy)
+                    .disabled(
+                        services.mcpServerController.state.isBusy
+                            || services.mcpServerController.isExternallyManaged
+                    )
 
                 if services.mcpServerController.state.isBusy {
                     ProgressView()
@@ -666,6 +669,9 @@ struct SettingsView: View {
     }
 
     private var mcpPrimaryActionTitle: String {
+        if services.mcpServerController.isExternallyManaged {
+            return "Running in Background"
+        }
         switch services.mcpServerController.state {
         case .stopped, .failed:
             return "Start MCP Server"
@@ -691,6 +697,7 @@ struct SettingsView: View {
     }
 
     private func toggleMCPServer() {
+        guard !services.mcpServerController.isExternallyManaged else { return }
         if services.mcpServerController.state.isRunning {
             services.mcpServerController.stop()
         } else {

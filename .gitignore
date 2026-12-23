@@ -23,6 +23,7 @@ test-results/
 
 # Build and dependency output
 Build/
+BuildService/
 .build/
 node_modules/
 dist/

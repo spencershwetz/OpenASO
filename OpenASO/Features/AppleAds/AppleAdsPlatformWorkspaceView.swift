@@ -6,6 +6,8 @@ import SwiftUI
 final class AppleAdsPlatformWorkspaceModel {
     enum Page: String, CaseIterable, Identifiable {
         case popularity = "Search Popularity"
+        case impressionShare = "Impression Share"
+        case recommendations = "Recommendations"
         case campaigns = "Campaigns"
         case apps = "Owned Apps"
 
@@ -21,10 +23,15 @@ final class AppleAdsPlatformWorkspaceModel {
     var campaigns: [AppleAdsPlatformCampaignSummary] = []
     var apps: [AppleAdsPromotedApp] = []
     var popularityRows: [AppleAdsSearchTermPopularity] = []
+    var impressionShareRows: [AppleAdsImpressionShareSummary] = []
+    var recommendationRows: [AppleAdsRecommendationSummary] = []
     var searchQuery = ""
     var searchTermsText = "productivity, focus, habits"
     var countryOrRegion = "US"
     var recentWeekCount = 4
+    var promotedObjectID = ""
+    var promotedObjectType = AppleAdsPromotedObjectType.app
+    var impressionShareReportType = AppleAdsImpressionShareReportType.allSlots
     var isLoading = false
     var errorMessage: String?
 
@@ -119,10 +126,75 @@ final class AppleAdsPlatformWorkspaceModel {
         }
     }
 
+    func searchImpressionShare() async {
+        guard !isLoading else { return }
+        isLoading = true
+        errorMessage = nil
+        defer { isLoading = false }
+
+        do {
+            impressionShareRows = try await api.impressionShare(
+                promotedObjectID: promotedObjectID,
+                countryOrRegion: countryOrRegion,
+                window: .recentCompletedWeeks(
+                    asOf: .now,
+                    weekCount: max(1, min(recentWeekCount, 65))
+                ),
+                reportType: impressionShareReportType,
+                using: credentialStore.apiCredentials
+            )
+        } catch {
+            errorMessage = OpenASOError.map(error).localizedDescription
+        }
+    }
+
+    func loadRecommendations() async {
+        guard !isLoading else { return }
+        isLoading = true
+        errorMessage = nil
+        defer { isLoading = false }
+
+        do {
+            recommendationRows = try await api.recommendations(
+                promotedObjectID: promotedObjectID,
+                promotedObjectType: promotedObjectType,
+                using: credentialStore.apiCredentials,
+                limit: 100
+            )
+        } catch {
+            errorMessage = OpenASOError.map(error).localizedDescription
+        }
+    }
+
+    func useOwnedApp(_ app: AppleAdsPromotedApp) {
+        promotedObjectID = String(app.adamId)
+        promotedObjectType = .app
+        page = .impressionShare
+    }
+
     func loadSelectedPage() async throws {
         switch page {
         case .popularity:
             break
+        case .impressionShare:
+            if !promotedObjectID.isEmpty {
+                impressionShareRows = try await api.impressionShare(
+                    promotedObjectID: promotedObjectID,
+                    countryOrRegion: countryOrRegion,
+                    window: .recentCompletedWeeks(asOf: .now, weekCount: recentWeekCount),
+                    reportType: impressionShareReportType,
+                    using: credentialStore.apiCredentials
+                )
+            }
+        case .recommendations:
+            if !promotedObjectID.isEmpty {
+                recommendationRows = try await api.recommendations(
+                    promotedObjectID: promotedObjectID,
+                    promotedObjectType: promotedObjectType,
+                    using: credentialStore.apiCredentials,
+                    limit: 100
+                )
+            }
         case .campaigns:
             campaigns = try await api.listCampaigns(
                 using: credentialStore.apiCredentials,
@@ -155,6 +227,8 @@ final class AppleAdsPlatformWorkspaceModel {
         campaigns = []
         apps = []
         popularityRows = []
+        impressionShareRows = []
+        recommendationRows = []
         await load()
     }
 }
@@ -220,7 +294,7 @@ private struct AppleAdsPlatformWorkspaceContent: View {
                     }
                 }
                 .pickerStyle(.segmented)
-                .frame(width: 460)
+                .frame(maxWidth: 680)
 
                 Spacer()
 
@@ -263,6 +337,48 @@ private struct AppleAdsPlatformWorkspaceContent: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
+            } else if model.page == .impressionShare {
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack {
+                        TextField("App Adam ID", text: $model.promotedObjectID)
+                        TextField("Country", text: $model.countryOrRegion)
+                            .frame(width: 90)
+                        Picker("Report", selection: $model.impressionShareReportType) {
+                            ForEach(AppleAdsImpressionShareReportType.allCases) {
+                                Text($0.title).tag($0)
+                            }
+                        }
+                        .frame(width: 210)
+                        Stepper(
+                            "\(model.recentWeekCount) weeks",
+                            value: $model.recentWeekCount,
+                            in: 1...65
+                        )
+                        .frame(width: 150)
+                        Button("Query") { Task { await model.searchImpressionShare() } }
+                            .disabled(model.isLoading || model.promotedObjectID.isEmpty)
+                    }
+                    Text("Returns Apple's weekly, privacy-filtered impression share, rank, and search popularity for the promoted app.")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+            } else if model.page == .recommendations {
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack {
+                        TextField("App Adam ID or Maps brand ID", text: $model.promotedObjectID)
+                        Picker("Type", selection: $model.promotedObjectType) {
+                            ForEach(AppleAdsPromotedObjectType.allCases) {
+                                Text($0.title).tag($0)
+                            }
+                        }
+                        .frame(width: 190)
+                        Button("Load") { Task { await model.loadRecommendations() } }
+                            .disabled(model.isLoading || model.promotedObjectID.isEmpty)
+                    }
+                    Text("Read-only view of daily budget and Target CPA recommendations. Apple Maps brands support daily budget recommendations only.")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
             } else if model.page == .apps {
                 HStack {
                     TextField("Search owned apps (3+ characters, or leave empty)", text: $model.searchQuery)
@@ -286,7 +402,9 @@ private struct AppleAdsPlatformWorkspaceContent: View {
 
     @ViewBuilder
     private var pageContent: some View {
-        if model.isLoading && model.campaigns.isEmpty && model.apps.isEmpty {
+        if model.isLoading && model.campaigns.isEmpty && model.apps.isEmpty
+            && model.popularityRows.isEmpty && model.impressionShareRows.isEmpty
+            && model.recommendationRows.isEmpty {
             Spacer()
             ProgressView("Loading Apple Ads…")
             Spacer()
@@ -300,10 +418,67 @@ private struct AppleAdsPlatformWorkspaceContent: View {
             switch model.page {
             case .popularity:
                 popularityList
+            case .impressionShare:
+                impressionShareList
+            case .recommendations:
+                recommendationsList
             case .campaigns:
                 campaignList
             case .apps:
                 appList
+            }
+        }
+    }
+
+    private var impressionShareList: some View {
+        Table(model.impressionShareRows) {
+            TableColumn("Search Term", value: \.searchTerm)
+            TableColumn("Country", value: \.countryOrRegion)
+            TableColumn("Week") { row in
+                Text(row.week ?? row.day ?? "—").monospacedDigit()
+            }
+            TableColumn("Share") { row in
+                Text(Self.shareText(low: row.lowShare, high: row.highShare))
+                    .monospacedDigit()
+            }
+            TableColumn("Rank") { row in
+                Text(row.rank.map(String.init) ?? "—").monospacedDigit()
+            }
+            TableColumn("Popularity") { row in
+                Text(row.searchPopularity.map(String.init) ?? "—").monospacedDigit()
+            }
+            TableColumn("App", value: \.appName)
+        }
+        .overlay {
+            if model.impressionShareRows.isEmpty {
+                ContentUnavailableView(
+                    "Query Impression Share",
+                    systemImage: "chart.bar.fill",
+                    description: Text("Enter an owned app's Adam ID to measure first-position or all-position share.")
+                )
+            }
+        }
+    }
+
+    private var recommendationsList: some View {
+        Table(model.recommendationRows) {
+            TableColumn("Campaign", value: \.campaignName)
+            TableColumn("Type") { Text($0.kind.rawValue) }
+            TableColumn("Current") { Text($0.currentAmount ?? "—").monospacedDigit() }
+            TableColumn("Recommended") { Text($0.recommendedAmount ?? "—").monospacedDigit() }
+            TableColumn("Expected Installs") {
+                Text($0.expectedInstalls.map(String.init) ?? "—").monospacedDigit()
+            }
+            TableColumn("Expected Spend") { Text($0.expectedSpend ?? "—").monospacedDigit() }
+            TableColumn("State") { Text($0.state ?? "—") }
+        }
+        .overlay {
+            if model.recommendationRows.isEmpty {
+                ContentUnavailableView(
+                    "No Recommendations Loaded",
+                    systemImage: "lightbulb",
+                    description: Text("Enter an app Adam ID or Apple Maps brand ID to review Apple's current recommendations.")
+                )
             }
         }
     }
@@ -391,6 +566,8 @@ private struct AppleAdsPlatformWorkspaceContent: View {
                 Text(String(app.adamId))
                     .font(.caption.monospaced())
                     .foregroundStyle(.secondary)
+                Button("Use") { model.useOwnedApp(app) }
+                    .buttonStyle(.borderless)
             }
             .padding(.vertical, 4)
         }
@@ -403,5 +580,12 @@ private struct AppleAdsPlatformWorkspaceContent: View {
                 )
             }
         }
+    }
+
+    private static func shareText(low: Double?, high: Double?) -> String {
+        guard let low, let high else { return "—" }
+        let lowPercent = Int((low * 100).rounded())
+        let highPercent = Int((high * 100).rounded())
+        return lowPercent == highPercent ? "\(lowPercent)%" : "\(lowPercent)–\(highPercent)%"
     }
 }

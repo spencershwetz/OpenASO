@@ -13,6 +13,10 @@ struct BackgroundRefreshInfrastructureTests {
             "OpenASO",
             OpenASOExecutionMode.mcpStdioArgument,
         ])
+        let mcpHTTP = OpenASOExecutionMode(arguments: [
+            "OpenASO",
+            OpenASOExecutionMode.mcpHTTPArgument,
+        ])
         let backgroundRefresh = OpenASOExecutionMode(arguments: [
             "OpenASO",
             BackgroundRefreshRuntime.argument,
@@ -21,7 +25,9 @@ struct BackgroundRefreshInfrastructureTests {
         #expect(graphical == .graphical)
         #expect(!graphical.suppressesApplicationUI)
         #expect(mcp == .mcpStdio)
+        #expect(mcpHTTP == .mcpHTTP)
         #expect(mcp.suppressesApplicationUI)
+        #expect(mcpHTTP.suppressesApplicationUI)
         #expect(backgroundRefresh == .backgroundRefresh)
         #expect(backgroundRefresh.suppressesApplicationUI)
     }

@@ -1523,6 +1523,38 @@ final class OpenASOMCPService: Sendable {
     }
   }
 
+  func removeTrackedApp(appStoreID: Int64) async throws -> OpenASOMCPRemoveTrackedAppResult {
+    let appStoreID = try OpenASOMCPValidation.appStoreID(appStoreID)
+
+    return try await backgroundModelStore.write { modelContext in
+      guard let trackedApp = try Self.fetchTrackedApp(appStoreID: appStoreID, in: modelContext)
+      else {
+        throw OpenASOError.appNotFound
+      }
+
+      let descriptor = FetchDescriptor<TrackedAppKeyword>(
+        predicate: #Predicate { track in
+          track.appStoreID == appStoreID
+        }
+      )
+      let trackedKeywords = try modelContext.fetch(descriptor)
+      try TrackedKeywordRefreshStatusStore.deleteStatuses(
+        for: trackedKeywords.map(\.identityKey),
+        in: modelContext
+      )
+      for track in trackedKeywords {
+        modelContext.delete(track)
+      }
+      let result = OpenASOMCPRemoveTrackedAppResult(
+        appStoreID: String(appStoreID),
+        name: trackedApp.name,
+        removedKeywordCount: trackedKeywords.count
+      )
+      modelContext.delete(trackedApp)
+      return result
+    }
+  }
+
   func updateKeywordNotes(
     appStoreID: Int64,
     keyword: String,

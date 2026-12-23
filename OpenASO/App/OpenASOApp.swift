@@ -22,6 +22,17 @@ struct OpenASOApp: App {
         }
 
         let startupState = Self.makeStartupState()
+        if executionMode == .mcpHTTP {
+            switch startupState {
+            case .ready(_, let services):
+                Self.runMCPHTTPAndExit(
+                    serverProvider: services.mcpServerProvider,
+                    port: services.settingsStore.mcpServerPort
+                )
+            case .storeUnavailable(let error):
+                Self.exitMCPStdio(with: error.diagnosticReport)
+            }
+        }
         if executionMode == .mcpStdio {
             switch startupState {
             case .ready(_, let services):
@@ -76,6 +87,30 @@ struct OpenASOApp: App {
         dispatchMain()
     }
 
+    private static func runMCPHTTPAndExit(
+        serverProvider: OpenASOMCPServerProvider,
+        port: Int
+    ) -> Never {
+        Task { @MainActor in
+            do {
+                let endpointURL = try await OpenASOMCPHTTPRuntime.start(
+                    serverProvider: serverProvider,
+                    port: port
+                )
+                FileHandle.standardError.write(
+                    Data("OpenASO MCP HTTP server listening at \(endpointURL.absoluteString)\n".utf8)
+                )
+            } catch {
+                FileHandle.standardError.write(
+                    Data("OpenASO MCP HTTP server failed: \(String(reflecting: error))\n".utf8)
+                )
+                Foundation.exit(1)
+            }
+        }
+        RunLoop.main.run()
+        fatalError("The MCP HTTP run loop stopped unexpectedly.")
+    }
+
     private static func exitMCPStdio(with diagnostic: String) -> Never {
         FileHandle.standardError.write(Data("OpenASO MCP server failed: \(diagnostic)\n".utf8))
         Foundation.exit(1)
@@ -91,6 +126,7 @@ struct OpenASOApp: App {
                     .frame(idealWidth: 1000, idealHeight: 760)
                     .task {
                         if ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil {
+                            await services.mcpServerController.detectExternalServer()
                             await services.backgroundRefreshAgentController.reconcile(
                                 isEnabled: services.settingsStore.isAutomaticRefreshEnabled
                             )

@@ -402,6 +402,9 @@ struct RootSidebarView: View {
     }
 
     private var mcpHelpText: String {
+        if services.mcpServerController.isExternallyManaged {
+            return "MCP server running in the background at http://127.0.0.1:\(services.settingsStore.mcpServerPort)/mcp"
+        }
         switch services.mcpServerController.state {
         case .running(let endpointURL):
             return "MCP server running at \(endpointURL.absoluteString)"

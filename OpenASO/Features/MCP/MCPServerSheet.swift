@@ -203,7 +203,7 @@ struct MCPServerSheet: View {
                     toggleServer()
                 }
                 .keyboardShortcut(.defaultAction)
-                .disabled(controller.state.isBusy)
+                .disabled(controller.state.isBusy || controller.isExternallyManaged)
             }
         }
     }
@@ -276,6 +276,9 @@ struct MCPServerSheet: View {
     }
 
     private var primaryActionTitle: String {
+        if controller.isExternallyManaged {
+            return "Running in Background"
+        }
         switch controller.state {
         case .running, .stopping:
             return "Stop MCP Server"
@@ -300,6 +303,9 @@ struct MCPServerSheet: View {
     }
 
     private var statusDetail: String {
+        if controller.isExternallyManaged {
+            return "Managed by macOS at \(httpEndpoint). It starts automatically when you log in."
+        }
         switch controller.state {
         case .stopped:
             return "Ready to accept local MCP HTTP connections once started."
@@ -341,6 +347,7 @@ struct MCPServerSheet: View {
     }
 
     private func toggleServer() {
+        guard !controller.isExternallyManaged else { return }
         if controller.state.isRunning {
             controller.stop()
         } else {

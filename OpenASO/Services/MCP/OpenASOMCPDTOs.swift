@@ -110,6 +110,12 @@ struct OpenASOMCPAddTrackedAppResult: Codable, Sendable {
     let summary: OpenASOMCPMutationSummary
 }
 
+struct OpenASOMCPRemoveTrackedAppResult: Codable, Sendable {
+    let appStoreID: String
+    let name: String
+    let removedKeywordCount: Int
+}
+
 struct OpenASOMCPAppOverview: Codable, Sendable {
     let app: OpenASOMCPAppSummary
     let storefrontMetadata: [OpenASOMCPStorefrontMetadata]

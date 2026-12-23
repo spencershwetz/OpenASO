@@ -42,6 +42,7 @@ final class OpenASOMCPServerController {
     private var localServer: OpenASOMCPLocalHTTPServer?
 
     private(set) var state: State = .stopped
+    private(set) var isExternallyManaged = false
 
     init(
         portProvider: @escaping @MainActor () -> Int = { MCPServerPort.defaultValue },
@@ -57,6 +58,7 @@ final class OpenASOMCPServerController {
         }
 
         state = .starting
+        isExternallyManaged = false
         Task { @MainActor in
             do {
                 let port = portProvider()
@@ -74,6 +76,9 @@ final class OpenASOMCPServerController {
     }
 
     func stop() {
+        guard !isExternallyManaged else {
+            return
+        }
         guard !state.isBusy else {
             return
         }
@@ -89,6 +94,40 @@ final class OpenASOMCPServerController {
             self.localServer = nil
             self.state = .stopped
         }
+    }
+
+    func detectExternalServer() async {
+        guard !state.isRunning, !state.isBusy else { return }
+        let endpointURL = URL(string: "http://127.0.0.1:\(portProvider())/mcp")!
+        var request = URLRequest(url: endpointURL)
+        request.timeoutInterval = 1.5
+        do {
+            let (_, response) = try await URLSession.shared.data(for: request)
+            guard response is HTTPURLResponse else { return }
+            isExternallyManaged = true
+            state = .running(endpointURL)
+        } catch {
+            isExternallyManaged = false
+        }
+    }
+}
+
+enum OpenASOMCPHTTPRuntime {
+    @MainActor private static var retainedServer: OpenASOMCPLocalHTTPServer?
+
+    @MainActor
+    static func start(
+        serverProvider: OpenASOMCPServerProvider,
+        port: Int
+    ) async throws -> URL {
+        let server = try await OpenASOMCPLocalHTTPServer.start(
+            makeServer: {
+                try await serverProvider.makeServer()
+            },
+            port: port
+        )
+        retainedServer = server
+        return server.endpointURL
     }
 }
 
